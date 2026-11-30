@@ -1,19 +1,10 @@
 <!DOCTYPE html>
-<script type="application/json" id="cowork-artifact-meta">
-{
-  "name": "Ahmed Salman Md Website",
-  "schemaVersion": 1,
-  "description": "Professional profile website for Dr. Ahmed Salman — Consultant Gastroenterologist, Hepatologist & General Physician. Credentials, appointments, clinical expertise, research, editorial roles, and contact.",
-  "mcpTools": [],
-  "mcpServerNames": []
-}
-</script>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dr. Ahmed Salman — Consultant Gastroenterologist &amp; Hepatologist</title>
-<meta name="description" content="Dr. Ahmed Salman — Consultant Gastroenterologist & Hepatologist. Associate Professor of Internal Medicine & Gastroenterology, Cairo University; Senior Clinical Lecturer, The University of Queensland. FRACP, FRCP.">
+<title>Dr. Ahmed Salman — Consultant Physician | Internal Medicine, Gastroenterology &amp; Hepatology</title>
+<meta name="description" content="Dr. Ahmed Salman — Consultant Physician in Internal Medicine with an interest in gastroenterology and hepatology, Melbourne. Associate Professor of Internal Medicine &amp; Gastroenterology, Cairo University; Senior Clinical Lecturer, The University of Queensland. FRACP, FEFIM, FRCP.">
 <style>
   :root{
     --navy:#0f2a4a;
@@ -141,6 +132,7 @@
 
   /* Contact */
   .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:44px}
+  .contact-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 44px}
   .c-item{display:flex;gap:15px;margin-bottom:20px}
   .c-item .icon{flex:0 0 44px;height:44px;border-radius:12px;background:var(--blue-light);display:flex;align-items:center;justify-content:center;font-size:1.2rem}
   .c-item .k{font-weight:700;color:var(--navy);font-size:.93rem}
@@ -157,7 +149,7 @@
   footer a{color:#fff}
 
   @media(max-width:900px){
-    .hero-inner,.about-grid,.contact-grid,.cred-grid,.two-col{grid-template-columns:1fr}
+    .hero-inner,.about-grid,.contact-grid,.contact-list,.cred-grid,.two-col{grid-template-columns:1fr}
     .cards{grid-template-columns:1fr}
     .stats-inner{grid-template-columns:repeat(2,1fr)}
     .portrait{order:-1}
@@ -194,7 +186,7 @@
     <div>
       <span class="kicker">Gastroenterology · Hepatology · Internal Medicine</span>
       <h1>Dr. Ahmed Salman</h1>
-      <div class="creds">MBBCh, MSc, MD (PhD), FRACP, FRCP (Lond · Edin · Irel), MRCP (UK)</div>
+      <div class="creds">MBBCh, MSc, MD (PhD), FRACP, FEFIM, FRCP (Lond · Edin · Irel), MRCP (UK)</div>
       <p class="lead">Dual-trained Consultant Physician in Internal Medicine, Gastroenterology &amp; Hepatology, practising in Melbourne at Direct Endoscopy — Knox Private Hospital. Consultant-level experience across tertiary, academic, regional, and private healthcare settings in Australia, Saudi Arabia, and Egypt.</p>
       <a class="btn btn-primary" href="#contact">Book an Appointment</a>
       <a class="btn btn-ghost" href="#research">View Research</a>
@@ -205,10 +197,10 @@
 
 <div class="stats">
   <div class="container stats-inner">
-    <div class="stat"><div class="n">122</div><div class="l">Peer-Reviewed Publications</div></div>
-    <div class="stat"><div class="n">1,040</div><div class="l">Citations · h-index 18</div></div>
+    <div class="stat"><div class="n">128</div><div class="l">Peer-Reviewed Publications</div></div>
+    <div class="stat"><div class="n">1,061</div><div class="l">Citations · h-index 19</div></div>
     <div class="stat"><div class="n">4,000+</div><div class="l">Endoscopic Procedures</div></div>
-    <div class="stat"><div class="n">6</div><div class="l">Royal College Fellowships &amp; Memberships</div></div>
+    <div class="stat"><div class="n">7</div><div class="l">College Fellowships &amp; Memberships</div></div>
     <div class="stat"><div class="n">15+</div><div class="l">Years of Clinical Experience</div></div>
   </div>
 </div>
@@ -218,7 +210,7 @@
     <div class="sec-head"><span class="tag">About</span><h2>Clinician, Academic &amp; Researcher</h2></div>
     <div class="about-grid">
       <div>
-        <p>Dr. Ahmed Salman is a dual-trained Consultant Physician in Internal Medicine, Gastroenterology, and Hepatology, currently practising at Direct Endoscopy — Knox Private Hospital in Melbourne. He is a Fellow of the Royal Australasian College of Physicians (FRACP) and of the Royal Colleges of Physicians of London, Edinburgh, and Ireland, and holds a PhD in Internal Medicine from Cairo University.</p>
+        <p>Dr. Ahmed Salman is a dual-trained Consultant Physician in Internal Medicine, Gastroenterology, and Hepatology, currently practising at Direct Endoscopy — Knox Private Hospital in Melbourne. He is a Fellow of the Royal Australasian College of Physicians (FRACP), the European Federation of Internal Medicine (FEFIM), and the Royal Colleges of Physicians of London, Edinburgh, and Ireland, and holds a PhD in Internal Medicine from Cairo University.</p>
         <p>His consultant career spans tertiary, regional, and private healthcare settings across three countries — including Queensland Health (Wide Bay Hospital and Princess Alexandra Hospital), private gastroenterology practice in Perth and Melbourne, WA Country Health Service, Adult Transplant Hepatology at King Faisal Specialist Hospital &amp; Research Centre in Riyadh, and Cairo University Hospitals. He is experienced in complex inpatient and outpatient care, endoscopy service delivery, multidisciplinary practice, and clinical service development.</p>
         <p>He serves as Associate Professor of Internal Medicine, Gastroenterology &amp; Hepatology at the Faculty of Medicine, Cairo University (Kasr Al-Ainy), and as Senior Clinical Lecturer at the Faculty of Medicine, The University of Queensland, Australia. His clinical career spans Cairo University Hospitals — including a decade as endoscopist at the Al-Ebrashi Unit for Hepato-gastroenterology — and hospital medicine in Australia.</p>
         <p>His practice covers diagnostic and therapeutic gastroscopy and colonoscopy, emergency gastrointestinal bleeding, chronic liver disease and cirrhosis, inflammatory bowel disease, metabolic liver disease (MASLD), and the medical care of bariatric patients, supported by advanced training in ERCP/EUS and diagnostic and interventional ultrasound.</p>
@@ -229,7 +221,7 @@
         <div class="fact"><span class="k">Specialty</span><span class="v">Gastroenterology, Hepatology &amp; Internal Medicine</span></div>
         <div class="fact"><span class="k">Practice</span><span class="v">Direct Endoscopy — Knox Private Hospital, Melbourne, VIC</span></div>
         <div class="fact"><span class="k">Academic</span><span class="v">Assoc. Professor, Cairo University · Senior Clinical Lecturer, UQ</span></div>
-        <div class="fact"><span class="k">Fellowships</span><span class="v">FRACP · FRCP (Lond) · FRCPE · FRCPI</span></div>
+        <div class="fact"><span class="k">Fellowships</span><span class="v">FRACP · FEFIM · FRCP (Lond) · FRCPE · FRCPI</span></div>
         <div class="fact"><span class="k">Endoscopy</span><span class="v">CCRTGE &amp; NZ Conjoint certified</span></div>
         <div class="fact"><span class="k">Registration</span><span class="v">AHPRA · MCNZ · GMC (UK) · Egypt</span></div>
         <div class="fact"><span class="k">ORCID</span><span class="v"><a href="https://orcid.org/0000-0003-0026-0841" target="_blank" rel="noopener">0000-0003-0026-0841</a></span></div>
@@ -257,6 +249,7 @@
           <li><b>FRCP</b> — Royal College of Physicians of London, 2023</li>
           <li><b>FRCPE</b> — Royal College of Physicians of Edinburgh, 2024</li>
           <li><b>FRCPI</b> — Royal College of Physicians of Ireland, 2023</li>
+          <li><b>FEFIM</b> — European Federation of Internal Medicine, 2026</li>
         </ul>
       </div>
       <div class="cred-card">
@@ -356,7 +349,7 @@
         <h3>Consultations &amp; Endoscopy — Melbourne</h3>
         <p>Direct Endoscopy, Knox Day Private Hospital, Melbourne, VIC · New patients and GP referrals welcome.</p>
       </div>
-      <a class="btn" href="tel:+61423703079">Call +61 423 703 079</a>
+      <a class="btn" href="#contact">Contact Details</a>
     </div>
   </div>
 </section>
@@ -364,7 +357,7 @@
 <section id="research">
   <div class="container">
     <div class="sec-head"><span class="tag">Research</span><h2>Research &amp; Publications</h2></div>
-    <p style="max-width:72ch;color:#33414f">122 peer-reviewed publications in Web of Science-, Scopus-, and PubMed-indexed journals — 89 published and 33 accepted in press — with 1,040 Google Scholar citations and an h-index of 18, spanning prospective clinical studies, translational biomarker research, and systematic reviews and meta-analyses.</p>
+    <p style="max-width:72ch;color:#33414f">128 peer-reviewed publications in Web of Science-, Scopus-, and PubMed-indexed journals — 89 published and 39 accepted in press — with 1,061 Google Scholar citations and an h-index of 19, spanning prospective clinical studies, translational biomarker research, and systematic reviews and meta-analyses.</p>
     <div class="chips">
       <span class="chip">Metabolic Gastroenterology &amp; MASLD</span>
       <span class="chip">Bariatric Interventions</span>
@@ -376,7 +369,7 @@
       <span class="chip">Molecular Biomarkers</span>
     </div>
 
-    <h3 style="color:var(--navy);margin-bottom:16px">Complete List of Publications (122)</h3>
+    <h3 style="color:var(--navy);margin-bottom:16px">Complete List of Publications (128)</h3>
     <details class="pubcat" open>
       <summary>Selected Peer-Reviewed Publications <span class="pcount">10</span></summary>
       <div class="pub">
@@ -850,7 +843,7 @@
       </div>
     </details>
     <details class="pubcat">
-      <summary>Accepted for Publication (In Press) <span class="pcount">33</span></summary>
+      <summary>Accepted for Publication (In Press) <span class="pcount">39</span></summary>
       <div class="pub">
         <div class="title">90. Intraoperative Portal Vein Pressure and Post-Transplant Graft Outcomes in Adult Liver Transplantation: A Systematic Review</div>
         <div class="auth">Salman A, Marwan A, Elewa A, Abdallah A, Taha A</div>
@@ -1007,14 +1000,44 @@
         <div class="meta">Artificial Intelligence in Cancer.  Accepted 2026, Article in Press</div>
       </div>
       <div class="pub">
-        <div class="title">121. Smart ERCP for Pancreatic Cancer-Related Biliary Obstruction: The Emerging Role of Artificial Intelligence</div>
+        <div class="title">121. Artificial Intelligence Applications Along the ERCP Pathway: An Evidence Map and Relevance to Pancreatic Cancer-Related Biliary Obstruction</div>
         <div class="auth">Salman A</div>
         <div class="meta">ASIDE Gastroenterology. Accepted 2026, Article in Press</div>
       </div>
       <div class="pub">
-        <div class="title">122. Readiness Tiers and Risk of Bias Are Separate Judgments</div>
+        <div class="title">122. LETTER TO THE EDITOR: Readiness Tiers and Risk of Bias Are Separate Judgments</div>
         <div class="auth">Salman A</div>
         <div class="meta">Journal of Gastroenterology and Hepatology. Accepted 2026, Article in Press</div>
+      </div>
+      <div class="pub">
+        <div class="title">123. Sleeve Within a Sleeve: A Systematic Review and Meta-Analysis of Endoscopic Suturing and Plication for Recurrent Weight Gain or Suboptimal Clinical Response After Sleeve Gastrectomy</div>
+        <div class="auth">Salman A</div>
+        <div class="meta">Minimally Invasive Therapy &amp; Allied Technologies. Accepted 2026, Article in Press</div>
+      </div>
+      <div class="pub">
+        <div class="title">124. Artificial intelligence for autoimmune gastritis: Endoscopic recognition, histologic differentiation, and neoplasia risk stratification</div>
+        <div class="auth">Salman A</div>
+        <div class="meta">Artificial Intelligence in Gastroenterology. Accepted 2026, Article in Press</div>
+      </div>
+      <div class="pub">
+        <div class="title">125. Transvaginal small bowel evisceration twenty-two years after laparoscopic hysterectomy: A case report</div>
+        <div class="auth">Ahmed Salman A, Salman M, Khan N, Toh W, Tourky M, Ali M and Elserafy A</div>
+        <div class="meta">World Journal of Clinical Cases. Accepted 2026, Article in Press</div>
+      </div>
+      <div class="pub">
+        <div class="title">126. Cholestasis as a pharmacokinetic disease: transporter suppression, dosing errors, and recovery after biliary stenting</div>
+        <div class="auth">Salman A and Salman M</div>
+        <div class="meta">World Journal of Translational Medicine. Accepted 2026, Article in Press</div>
+      </div>
+      <div class="pub">
+        <div class="title">127. Artificial Intelligence in Endoscopic Risk Stratification of Gastric Precancerous Conditions: Gastric Atrophy, Intestinal Metaplasia, and Beyond</div>
+        <div class="auth">Salman A, Marwan A, Elewa A</div>
+        <div class="meta">Gastroenterology Review/Przegląd Gastroenterologiczny. Accepted 2026, Article in Press</div>
+      </div>
+      <div class="pub">
+        <div class="title">128. Digital Twins of the Cirrhotic Patient: Coupling Portal Hemodynamic Modeling with Longitudinal Clinical Data for Individualized Decompensation Risk and In-Silico Trial Design</div>
+        <div class="auth">Salman A</div>
+        <div class="meta">Frontiers in Medicine. Accepted 2026, Article in Press</div>
       </div>
     </details>
 
@@ -1039,12 +1062,14 @@
           <li><b>Associate Editor</b> — Cureus: Journal of Medical Science</li>
           <li><b>Editorial Board Member</b> — World Journal of Hepatology (Q2)</li>
           <li><b>Editorial Board Member</b> — Clinical and Experimental Gastroenterology</li>
-          <li><b>Peer Reviewer</b> — World Journal of Gastroenterology, International Journal of Surgery, and other indexed journals</li>
+          <li><b>Editorial Board Member</b> — Gastroenterology Nexus (GN), 2026–2027</li>
+          <li><b>Invited Peer Reviewer</b> — 40+ completed reviews for 24+ journals, including International Journal of Surgery, World Journal of Gastroenterology, World Journal of Diabetes &amp; Transplantation</li>
         </ul>
       </div>
       <div class="cred-card">
         <h3>🏆 Prizes &amp; Awards</h3>
         <ul>
+          <li><b>Research cited in international clinical guidance</b> — IFSO/ASMBS evidence review, Egyptian MAFLD guidelines &amp; AASD position statement, 2022–2025</li>
           <li><b>Cairo University Prize for Scientific Medical Research</b> — 2020, 2021, 2022, 2023 &amp; 2024</li>
           <li><b>First Rank</b> — Egyptian Fellowship Exams in Internal Medicine, 2021</li>
           <li><b>Third Rank</b> — Egyptian Fellowship Exams in Gastroenterology &amp; Hepatology, 2020</li>
@@ -1058,7 +1083,7 @@
         <ul>
           <li>American College of Gastroenterology (ACG) · American Gastroenterological Association (AGA) · ASGE · AASLD · ACP</li>
           <li>Gastroenterological Society of Australia (GESA) · IMSANZ · Australian Medical Association (AMA)</li>
-          <li>Royal Colleges of Physicians — London, Edinburgh, Ireland &amp; Glasgow</li>
+          <li>Royal Colleges of Physicians — London, Edinburgh, Ireland &amp; Glasgow · European Federation of Internal Medicine (EFIM)</li>
         </ul>
       </div>
       <div class="cred-card">
@@ -1076,41 +1101,24 @@
 <section id="contact">
   <div class="container">
     <div class="sec-head"><span class="tag">Contact</span><h2>Get in Touch</h2></div>
-    <div class="contact-grid">
-      <div>
+    <div class="contact-list">
         <div class="c-item"><div class="icon">🏥</div><div><div class="k">Practice — Melbourne</div><div class="v">Direct Endoscopy, Knox Day Private Hospital, Melbourne, VIC, Australia<br><a href="mailto:Ahmed.Salman@directendoscopy.com.au">Ahmed.Salman@directendoscopy.com.au</a></div></div></div>
-        <div class="c-item"><div class="icon">📞</div><div><div class="k">Phone</div><div class="v"><a href="tel:+61423703079">+61 423 703 079</a></div></div></div>
         <div class="c-item"><div class="icon">🎓</div><div><div class="k">Academic</div><div class="v">The University of Queensland — <a href="mailto:a.salman@uq.edu.au">a.salman@uq.edu.au</a><br>Cairo University — <a href="mailto:awea84@kasralainy.edu.eg">awea84@kasralainy.edu.eg</a></div></div></div>
         <div class="c-item"><div class="icon">✉️</div><div><div class="k">Email</div><div class="v"><a href="mailto:awea844@gmail.com">awea844@gmail.com</a></div></div></div>
         <div class="c-item"><div class="icon">🔗</div><div><div class="k">Profiles</div><div class="v"><a href="https://orcid.org/0000-0003-0026-0841" target="_blank" rel="noopener">ORCID</a> · <a href="https://scholar.google.com/citations?hl=en&amp;user=ZxT6eNwAAAAJ" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://www.researchgate.net/profile/Ahmed_Salman21" target="_blank" rel="noopener">ResearchGate</a></div></div></div>
-      </div>
-      <form id="contactForm">
-        <div class="field"><label for="name">Name</label><input id="name" type="text" placeholder="Your full name" required></div>
-        <div class="field"><label for="email">Email</label><input id="email" type="email" placeholder="you@example.com" required></div>
-        <div class="field"><label for="msg">Message</label><textarea id="msg" placeholder="How can I help you?" required></textarea></div>
-        <button class="btn btn-primary" type="submit" style="border:none;cursor:pointer;width:100%">Send Message</button>
-      </form>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="container foot">
-    <div>© <span id="yr"></span> Dr. Ahmed Salman — Consultant Gastroenterologist, Hepatologist &amp; General Physician</div>
+    <div>© <span id="yr"></span> Dr. Ahmed Salman — Consultant Physician · Internal Medicine, Gastroenterology &amp; Hepatology</div>
     <div><a href="https://orcid.org/0000-0003-0026-0841" target="_blank" rel="noopener">ORCID</a> · <a href="#about">About</a> · <a href="#contact">Contact</a></div>
   </div>
 </footer>
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
-  document.getElementById('contactForm').addEventListener('submit', function(e){
-    e.preventDefault();
-    var n = document.getElementById('name').value;
-    var em = document.getElementById('email').value;
-    var m = document.getElementById('msg').value;
-    var body = encodeURIComponent(m + "\n\n— " + n + " (" + em + ")");
-    location.href = "mailto:awea844@gmail.com?subject=" + encodeURIComponent("Website enquiry from " + n) + "&body=" + body;
-  });
   document.querySelectorAll('#navlinks a').forEach(function(a){
     a.addEventListener('click', function(){ document.getElementById('navlinks').classList.remove('open'); });
   });
