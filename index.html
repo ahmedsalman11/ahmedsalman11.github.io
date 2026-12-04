@@ -133,6 +133,9 @@
   /* Contact */
   .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:44px}
   .contact-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 44px}
+  .book-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .book-actions .btn{padding:10px 20px;font-size:.9rem}
+  .book-actions .btn-ghost{margin-left:0}
   .c-item{display:flex;gap:15px;margin-bottom:20px}
   .c-item .icon{flex:0 0 44px;height:44px;border-radius:12px;background:var(--blue-light);display:flex;align-items:center;justify-content:center;font-size:1.2rem}
   .c-item .k{font-weight:700;color:var(--navy);font-size:.93rem}
@@ -1093,9 +1096,9 @@
 
 <section id="contact">
   <div class="container">
-    <div class="sec-head"><span class="tag">Contact</span><h2>Get in Touch</h2></div>
+    <div class="sec-head"><span class="tag">Appointments</span><h2>Book an Appointment</h2></div>
     <div class="contact-list">
-        <div class="c-item"><div class="icon">🏥</div><div><div class="k">Practice — Melbourne</div><div class="v">Direct Endoscopy, Knox Day Private Hospital, Melbourne, VIC, Australia<br><a href="mailto:Ahmed.Salman@directendoscopy.com.au">Ahmed.Salman@directendoscopy.com.au</a></div></div></div>
+        <div class="c-item"><div class="icon">🏥</div><div><div class="k">Direct Endoscopy — Knox Day Hospital</div><div class="v">520 Mountain Hwy, Bayswater VIC 3153<br>Bookings: <a href="mailto:staff@directendoscopy.com.au">staff@directendoscopy.com.au</a></div><div class="book-actions"><a class="btn btn-primary" href="mailto:staff@directendoscopy.com.au?subject=Appointment%20request%20%E2%80%94%20Dr%20Ahmed%20Salman">Email to Book</a><a class="btn btn-ghost" href="https://directendoscopy.com.au/book-online/" target="_blank" rel="noopener">Book Online</a></div></div></div>
         <div class="c-item"><div class="icon">🔗</div><div><div class="k">Profiles</div><div class="v"><a href="https://orcid.org/0000-0003-0026-0841" target="_blank" rel="noopener">ORCID</a> · <a href="https://scholar.google.com/citations?hl=en&amp;user=ZxT6eNwAAAAJ" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://www.researchgate.net/profile/Ahmed_Salman21" target="_blank" rel="noopener">ResearchGate</a></div></div></div>
     </div>
   </div>
